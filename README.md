@@ -15,7 +15,16 @@
 
 Pacsea is a TUI application for browsing and installing Arch and AUR packages. It includes an integrated Arch news and advisory feed, keyboard-first navigation, and optional support for extra package repositories you configure yourself.
 
-> **个人自用 fork**：本仓库基于 [Firstp1ck/Pacsea](https://github.com/Firstp1ck/Pacsea)。简体中文翻译由 AI 完成，可能有不准确之处；另含少量本地修补，未向上游提交 PR。
+> **个人自用 fork**：本仓库基于 [Firstp1ck/Pacsea](https://github.com/Firstp1ck/Pacsea)。简体中文翻译由 AI 完成，可能有不准确之处。
+>
+> 本地修补：
+> - China 镜像选项（更新系统的国家列表，键盘、鼠标、配置编辑器三处）
+> - archlinuxcn 搜索结果筛选（`repos.conf`，`enabled = false` 避免与系统仓库重复）
+> - Noctalia v5 主题模板（把 Noctalia 调色板渲染到 Pacsea `theme.conf`）
+> - paru 构建前 AI 审查（`aur-ai-review` + `opencode`）
+> - 安装前扫描配置（ClamAV、Trivy、Semgrep、ShellCheck）
+>
+> 以上修改未向上游提交 PR。
 
 ## Community
 <p align="center">
