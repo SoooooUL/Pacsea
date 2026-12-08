@@ -15,6 +15,8 @@
 
 Pacsea is a TUI application for browsing and installing Arch and AUR packages. It includes an integrated Arch news and advisory feed, keyboard-first navigation, and optional support for extra package repositories you configure yourself.
 
+> **个人自用 fork**：本仓库基于 [Firstp1ck/Pacsea](https://github.com/Firstp1ck/Pacsea)。简体中文翻译由 AI 完成，可能有不准确之处；另含少量本地修补，未向上游提交 PR。
+
 ## Community
 <p align="center">
 ✨ Idea or bug? <strong><a href="https://github.com/Firstp1ck/Pacsea/issues">Open an issue</a></strong> or check out <strong><a href="https://github.com/Firstp1ck/Pacsea/discussions/11">Idea Discussions</a></strong><br/>
